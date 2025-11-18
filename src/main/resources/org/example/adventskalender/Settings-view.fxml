@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="570.0" prefWidth="800.0" style="-fx-background-image: url('Background3.jpg'); -fx-background-repeat: no-repeat;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.adventskalender.SettingsController">
+   <children>
+      <HBox prefHeight="73.0" prefWidth="800.0">
+         <children>
+            <HBox prefHeight="73.0" prefWidth="373.0">
+               <children>
+                  <Label alignment="CENTER" prefHeight="73.0" prefWidth="375.0" text="Settings" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="38.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox prefHeight="73.0" prefWidth="427.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#BackToAdventskalender" text="SwitchBackToAdventskalender">
+                     <font>
+                        <Font name="System Bold" size="22.0" />
+                     </font>
+                     <HBox.margin>
+                        <Insets left="40.0" top="15.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+         </children></HBox>
+      <HBox fx:id="nextButton" prefHeight="509.0" prefWidth="753.0">
+         <children>
+            <VBox prefHeight="503.0" prefWidth="375.0">
+               <children>
+                  <HBox prefHeight="53.0" prefWidth="372.0">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="52.0" prefWidth="377.0" style="-fx-border-color: black;" text="MediaPlayer">
+                           <font>
+                              <Font name="System Bold" size="31.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="52.0" prefWidth="372.0">
+                     <children>
+                        <Label fx:id="songLabel" alignment="CENTER" prefHeight="52.0" prefWidth="377.0" textFill="#001dff">
+                           <font>
+                              <Font name="System Bold" size="31.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="22.0" prefWidth="372.0">
+                     <children>
+                        <ProgressBar prefHeight="18.0" prefWidth="341.0" progress="0.0">
+                           <HBox.margin>
+                              <Insets left="15.0" />
+                           </HBox.margin></ProgressBar>
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="37.0" prefWidth="375.0">
+                     <children>
+                        <Button fx:id="playButton" mnemonicParsing="false" onAction="#playMedia" text="Play">
+                           <HBox.margin>
+                              <Insets left="50.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font></Button>
+                        <Button fx:id="pauseButton" mnemonicParsing="false" onAction="#pauseMedia" text="PAUSE">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font></Button>
+                        <Button fx:id="resetButton" mnemonicParsing="false" onAction="#resetMedia" text="RESET">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font></Button>
+                        <Button fx:id="prevButton" mnemonicParsing="false" onAction="#PrevMedia" text="PREV">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font></Button>
+                        <Button fx:id="nextButton" mnemonicParsing="false" onAction="#NextMedia" text="Next">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font></Button>
+                     </children>
+                     <VBox.margin>
+                        <Insets left="5.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </children></HBox>
+   </children>
+</VBox>

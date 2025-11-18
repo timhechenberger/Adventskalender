@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="570.0" prefWidth="800.0" style="-fx-background-image: url('/1.gif'); -fx-background-repeat: no-repeat;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.adventskalender.AdventskalenderController">
+   <children>
+      <HBox prefHeight="73.0" prefWidth="800.0">
+         <children>
+            <HBox prefHeight="74.0" prefWidth="210.0">
+               <children>
+                  <ImageView fitHeight="58.0" fitWidth="109.0" onMouseClicked="#SetMouseSnowMan" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../SnowMan.png" />
+                     </image>
+                     <HBox.margin>
+                        <Insets top="10.0" />
+                     </HBox.margin>
+                  </ImageView>
+                  <ImageView fitHeight="53.0" fitWidth="59.0" onMouseClicked="#SetMouseStar" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../Star.png" />
+                     </image>
+                     <HBox.margin>
+                        <Insets top="10.0" />
+                     </HBox.margin>
+                  </ImageView>
+                  <ImageView fitHeight="74.0" fitWidth="88.0" onMouseClicked="#SetMouseMistlezweig" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../Mistlezweig.png" />
+                     </image>
+                     <HBox.margin>
+                        <Insets />
+                     </HBox.margin>
+                  </ImageView>
+               </children></HBox>
+            <HBox prefHeight="100.0" prefWidth="400.0">
+               <children>
+                  <Label alignment="CENTER" prefHeight="73.0" prefWidth="391.0" text="Merry Christmas" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="41.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="210.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#OpenSettings" prefHeight="35.0" prefWidth="196.0" text="SwitchToSettings">
+                     <HBox.margin>
+                        <Insets top="20.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font name="System Bold" size="19.0" />
+                     </font>
+                  </Button>
+               </children></HBox>
+         </children>
+      </HBox>
+      <HBox prefHeight="569.0" prefWidth="800.0">
+
+         <children>
+            <GridPane prefHeight="545.0" prefWidth="800.0">
+              <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+              </columnConstraints>
+              <rowConstraints>
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+              </rowConstraints>
+               <children>
+                  <Pane fx:id="Tür2" layoutX="10.0" layoutY="10.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="1">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="2" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür3" layoutX="170.0" layoutY="10.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="2">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="3" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür4" layoutX="330.0" layoutY="10.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="3">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="4" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür5" layoutX="490.0" layoutY="10.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="4">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="5" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür6" layoutX="10.0" layoutY="10.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.rowIndex="1">
+                     <children>
+                        <Label alignment="CENTER" layoutY="-4.0" prefHeight="94.0" prefWidth="160.0" text="6" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür7" layoutX="10.0" layoutY="99.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="7" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür8" layoutX="170.0" layoutY="99.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="8" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür9" layoutX="330.0" layoutY="99.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="3" GridPane.rowIndex="1">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="9" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür10" layoutX="10.0" layoutY="10.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="4" GridPane.rowIndex="1">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="10" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür11" layoutX="650.0" layoutY="99.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.rowIndex="2">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="11" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür12" layoutX="10.0" layoutY="188.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="12" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür13" layoutX="170.0" layoutY="188.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="13" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür14" layoutX="330.0" layoutY="188.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="3" GridPane.rowIndex="2">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="14" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür15" layoutX="490.0" layoutY="188.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="4" GridPane.rowIndex="2">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="15" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür16" layoutX="10.0" layoutY="188.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.rowIndex="3">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="16" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür17" layoutX="10.0" layoutY="276.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="17" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür18" layoutX="170.0" layoutY="276.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="18" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür19" layoutX="170.0" layoutY="276.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="3" GridPane.rowIndex="3">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="19" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür20" layoutX="330.0" layoutY="276.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="4" GridPane.rowIndex="3">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="20" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür23" layoutX="170.0" layoutY="295.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="2" GridPane.rowIndex="4">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="23" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür22" layoutX="330.0" layoutY="390.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="22" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür24" layoutX="330.0" layoutY="390.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.columnIndex="3" GridPane.rowIndex="4">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="24" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür21" layoutX="170.0" layoutY="351.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('/Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" GridPane.rowIndex="4">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="21" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children></Pane>
+                  <Pane fx:id="Tür1" layoutX="170.0" layoutY="10.0" onMouseClicked="#TürClicked" prefHeight="0.0" prefWidth="160.0" style="-fx-background-image: url('Present.png'); -fx-background-repeat: no-repeat; -fx-background-size: cover;">
+                     <children>
+                        <Label alignment="CENTER" prefHeight="94.0" prefWidth="160.0" text="1" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+               </children>
+            </GridPane>
+         </children></HBox>
+   </children>
+</VBox>

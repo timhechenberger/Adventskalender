@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.media.*?>
+<?import javafx.scene.text.*?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="570.0" prefWidth="800.0" style="-fx-background-image: url('/4.jpg'); -fx-background-repeat: no-repeat;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.adventskalender.AdventskalenderTürController">
+   <children>
+      <HBox prefHeight="76.0" prefWidth="800.0">
+         <children>
+            <HBox prefHeight="73.0" prefWidth="375.0">
+               <children>
+                  <Label prefHeight="71.0" prefWidth="165.0" text="Türchen:" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="38.0" />
+                     </font>
+                     <HBox.margin>
+                        <Insets left="10.0" />
+                     </HBox.margin></Label>
+                  <Label fx:id="InputDoor" alignment="CENTER" prefHeight="71.0" prefWidth="197.0" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="39.0" />
+                     </font>
+                  </Label>
+               </children></HBox>
+            <HBox prefHeight="100.0" prefWidth="427.0">
+               <children>
+
+                  <Button mnemonicParsing="false" onAction="#BackToAdventskalender" text="SwitchBackToAdventskalender">
+                     <HBox.margin>
+                        <Insets left="40.0" top="25.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font name="System Bold" size="22.0" />
+                     </font></Button>
+               </children></HBox>
+         </children></HBox>
+      <HBox prefHeight="390.0" prefWidth="783.0">
+         <children>
+            <MediaView fx:id="mediaView" fitHeight="380.0" fitWidth="620.0">
+               <HBox.margin>
+                  <Insets bottom="30.0" left="85.0" top="30.0" />
+               </HBox.margin>
+            </MediaView>
+         </children></HBox>
+      <HBox prefHeight="147.0" prefWidth="800.0">
+         <children>
+            <Button fx:id="pauseButton" mnemonicParsing="false" onAction="#pauseMedia" text="Pause">
+               <HBox.margin>
+                  <Insets left="290.0" right="20.0" top="20.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="playButton" alignment="CENTER" mnemonicParsing="false" onAction="#playMedia" text="Play">
+               <HBox.margin>
+                  <Insets right="10.0" top="20.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="resetButton" mnemonicParsing="false" onAction="#resetMedia" text="Reset">
+               <HBox.margin>
+                  <Insets left="10.0" top="20.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+         </children></HBox>
+   </children>
+</VBox>
